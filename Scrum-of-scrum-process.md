@@ -2,9 +2,10 @@ This wiki page describes the implementation of implementation of the scrum of sc
 
 ## Product backlog
 - The product backlog is implemented via the [issue tracker](https://github.com/openETCS/product-backlog/issues) of the dedicated [product backlog repository](https://github.com/openETCS/product-backlog).
-- The product backlog consits of _prioritized_ user stories. Priorities are integers in the interval [1...1000], with 1000 representing the highest priority. Note that the absolute value is of minor interest, priorization is only needed to classify backlog items by importance. Priorities are captured in the title of each user story respectively issue. Example: `US-Data-Dictionary Prio: 50` represents a user story with priority 50. The reason to capture the priority in the title is to make priority changes traceable, as the text of github issues may be changed without leaving any trace.
-- Every project member is eligible to propose user stories.
+- The product backlog consits of _prioritized_ user stories. Priorities are integers in the interval [1...1000], with 1000 representing the highest priority. Note that the absolute value is of minor interest, priorization is only needed to classify backlog items by importance. 
+- Priorities are captured in the title of each user story respectively issue. Example: `US-Data-Dictionary Prio: 500` represents a user story with priority 500. The reason to capture the priority in the title is to make priority changes traceable, as the text of github issues may be changed without leaving any trace.
 - The labels "Ready", "In Progress", and "Deferred" are used to capture the state of user stories. Note that closing an issue is equivalent to the state "Done".
+- Every project member is eligible to propose user stories.
 
 ## Waffle
 - The backlog can be visualized as a scrum board with help of the free web based tool [waffle](http://waffle.io). The use of waffle is completely optional, as it does not provide any additional information, but provides a more user friendly way to display the information in the backlog. 
