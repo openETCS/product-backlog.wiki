@@ -4,7 +4,7 @@ This wiki page describes the implementation of implementation of the scrum of sc
 - The product backlog is implemented via the [issue tracker](https://github.com/openETCS/product-backlog/issues) of the dedicated [product backlog repository](https://github.com/openETCS/product-backlog).
 - The product backlog consits of _prioritized_ user stories. Priorities are integers in the interval [1...1000], with 1000 representing the highest priority. Note that the absolute value is of minor interest, priorization is only needed to classify backlog items by importance. 
 - Priorities are captured in the title of each user story respectively issue. Example: `US-Data-Dictionary Prio: 500` represents a user story with priority 500. The reason to capture the priority in the title is to make priority changes traceable, as the text of github issues may be changed without leaving any trace.
-- The labels "Ready", "In Progress", and "Deferred" are used to capture the state of user stories. Note that closing an issue is equivalent to the state "Done".
+- The labels `Ready`, `In Progress`, and `Deferred` are used to capture the state of user stories. Note that closing an issue is equivalent to the state `Done`.
 - Every project member is eligible to propose user stories.
 ![Issue tracker screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_issuetracker.png)
 
@@ -22,5 +22,5 @@ This wiki page describes the implementation of implementation of the scrum of sc
   - describe the content of the user story in as few words as possible with single words conncatenated by hyphen
   - include the priority of the user story in form of " Prio: X" concatenated to the title, where X is an integer in the interval [1...1000]
   - not be changed during the lifetime of a user story, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
-- To visualize responsibilites a user story should be labeled with appropriate owner label (WP1,..., WP7) and  one or more stakeholder (WP1,..., WP7) labels. Moreover, the corresponding issue should be assigned to the WP leader (or the deputy) of the work package owning the user story.
+- To visualize responsibilites a user story should be labeled with appropriate owner label 'Owner WP1',...,'Owner WP7' and  one or more stakeholder labels 'Stakeholder WP1',...,'Stakeholder WP7'. Moreover, the corresponding issue should be assigned to the WP leader (or the deputy) of the work package owning the user story.
 ![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
