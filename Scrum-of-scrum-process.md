@@ -12,7 +12,8 @@ This wiki page describes the implementation of implementation of the scrum of sc
 ## User stories
 - User stories are implemented as [issues](https://github.com/openETCS/product-backlog/issues) in the product backlog repository
 - The title of any user story should
-  - begin with "US-"
+  - begin with "US-" (for User Story)
   - describe the content of the user story in as few words as possible with single words conncatenated by hyphen
   - include the priority of the user story in form of " Prio: X" concatenated to the title, where X is an integer in the interval [1...1000]
   - not be changed during the lifetime of a user story, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
+- To visualize responsibilites a user story should be labeled with appropriate owner label (WP1,..., WP7) and  one or more stakeholder (WP1,..., WP7) labels. Moreover, the corresponding issue should be assigned to the WP leader (or the deputy) of the work package owning the user story.
