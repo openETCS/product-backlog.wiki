@@ -26,10 +26,10 @@ This wiki page describes the implementation of implementation of the scrum of sc
 ![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
 
 ## User stories in progress / handling of tasks on WP level
-- For User stories that currently in progress a break down into _tasks_ should be done in the repository respectively issue tracker of the work package owning the user story.
+- For User stories that currently in progress a break down into tasks should be done in the repository respectively issue tracker of the work package owning the user story.
 - An issue representing a task should be set up as follows
-  - The name of the issue should begin with name of the corresponding user story of the product backlog for the sake of traceability.
-  - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags.
+  - Labels representing the name of the corresponding user story of the product backlog should be created and assigned to the issue.
+  - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
 
 ## Scrum of Scrum Meetings
 We will have a session for backlog grooming every second week. Mandatory participants for this meeting are the work package leaders (or their participants). The idea is to have this meeting alternating with the PMB meeting on Friday from 11:15  to 11:45 am. The meeting will be announced via the projects google calendar.
