@@ -10,17 +10,23 @@ This wiki page describes the implementation of implementation of the scrum of sc
 
 
 ## Waffle
-- The backlog can be visualized as a scrum board with help of the free web based tool [waffle](http://waffle.io). The use of waffle is completely optional, as it does not provide any additional information, but provides a more user friendly way to display the information in the backlog. 
+- The backlog can be visualized as a scrum board with help of the free web based tool [waffle](http://waffle.io). The use of waffle is completely optional, as it does not provide any additional information. However, waffle provides a more user friendly and intuitive way to display the information in the backlog. 
 - When using waffle the backlog items of the same category (e.g. _ready_) should be ordered by priority with the highest priority item on top.
 - Note that moving backlog items betweem columns will automatically assign the corresponding state labels.
 ![waffle screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_waffle.png)
 
 ## User stories
 - User stories are implemented as [issues](https://github.com/openETCS/product-backlog/issues) in the product backlog repository
-- The title of any user story should
+- The title of a user story should
   - begin with "US-" (for User Story)
   - describe the content of the user story in as few words as possible with single words conncatenated by hyphen
   - include the priority of the user story in form of " Prio: X" concatenated to the title, where X is an integer in the interval [1...1000]
-  - not be changed during the lifetime of a user story, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
+  - not be changed, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
 - To visualize responsibilites a user story should be labeled with appropriate owner label `Owner WP1`,...,`Owner WP7` and  one or more stakeholder labels `Stakeholder WP1`,...,`Stakeholder WP7`. Moreover, the corresponding issue should be assigned to the WP leader (or the deputy) of the work package owning the user story.
 ![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
+
+# Scrum of Scrum Meetings
+
+We will have a session for backlog grooming every second week. Mandatory participants for this meeting are the work package leaders (or their participants). The idea is to have this meeting alternating with the PMB meeting on Friday from 11:15  to 11:45 am. The meeting will be announced via the projects google calendar.
+
+For the initial backlog grooming there will be a dedicated meeting for each of the work packages.
