@@ -1,4 +1,4 @@
-This wiki page describes the implementation of implementation of the scrum of scrum process in the openETCS project. This discription is subject of ongoing work as the process may be changed or refined to best fit the needs of the project. The overall goal of the process is to gather and focus available resources of the project members in order to maximize the benefit to the projects goals. To allow project wide acceptance for the scrum of scrum process and minimize management overhead the implementation is chosen lightweight, e.g. without introducing additional tools.
+This wiki page describes the implementation of implementation of the scrum of scrum process in the openETCS project. This discription is subject of ongoing work as the process may be changed or refined to best fit the needs of the project. The overall goal of the process is to gather and focus available resources of the project members to work on the most urgent issues, i.e. to maximize the benefit for the overall the projects goals. To allow project wide acceptance for the scrum of scrum process and minimize management overhead the implementation is chosen lightweight, e.g. without introducing additional tools.
 
 ## Product backlog
 - The product backlog is implemented via the [issue tracker](https://github.com/openETCS/product-backlog/issues) of the dedicated [product backlog repository](https://github.com/openETCS/product-backlog).
@@ -32,7 +32,7 @@ This wiki page describes the implementation of implementation of the scrum of sc
   - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
 
 ## Scrum of Scrum Meetings
-- We will have a session for backlog grooming every second week. The idea is to have this meeting alternating with the PMB meeting on Friday from 11:15  to 11:45 am.
+- We will have a session for backlog grooming every second week. The idea is to have this meeting alternating with the PMB meeting on Friday from 11:15 to 11:45 am.
 - Mandatory participants for this meeting are the work package leaders (or their participants). 
 - The meeting will be announced via the projects google calendar.
 - For the initial backlog grooming there will be a dedicated meeting for each of the work packages.
