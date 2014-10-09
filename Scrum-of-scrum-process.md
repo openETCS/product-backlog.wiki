@@ -26,7 +26,7 @@ This wiki page describes the implementation of implementation of the scrum of sc
 ![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
 
 ## User stories in progress / handling of tasks on WP level
-- For User stories that currently in progress a break down into tasks should be done in the repository respectively issue tracker of the work package owning the user story.
+- For user stories that currently in progress a break down into tasks should be done in the repository respectively issue tracker of the work package owning the user story.
 - An issue representing a task should be set up as follows
   - Labels representing the name of the corresponding user story of the product backlog should be created and assigned to the issue.
   - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
