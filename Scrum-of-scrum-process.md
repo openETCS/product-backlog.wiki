@@ -11,7 +11,7 @@ This wiki page describes the implementation of the scrum of scrum process in the
 
 ## Waffle
 - The backlog can be visualized as a scrum board with help of the free web based tool [waffle](http://waffle.io). The use of waffle is completely optional, as it does not provide any additional information. However, waffle provides a more user friendly and intuitive way to display the information in the backlog. 
-- When using waffle the backlog items of the same category (e.g. _ready_) should be ordered by priority with the highest priority item on top.
+- When using waffle the backlog items of the same category (e.g. _ready_) could be ordered by priority with the highest priority item on top. Currently Waffle does not represent the oder inside the github issue. Due to this the priorization is not traceable and another way to handle priorities is needed.
 - Note that moving backlog items between columns will automatically assign the corresponding state labels.
 ![waffle screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_waffle.png)
 
