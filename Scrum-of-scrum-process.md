@@ -5,6 +5,10 @@ This wiki page describes the implementation of the scrum of scrum process in the
 - The product backlog consists of _prioritized_ user stories. Priorities are integers in the interval [1...1000], with 1000 representing the highest priority. Note that the absolute value is of minor interest, prioritizing is only needed to classify backlog items by importance. 
 - Priorities are captured in the title of each user story respectively issue. Example: `US-Data-Dictionary Prio: 500` represents a user story with priority 500. The reason to capture the priority in the title is to make priority changes traceable, as the text of github issues may be changed without leaving any trace.
 - The labels `Ready`, `In Progress`, and `Deferred` are used to capture the state of user stories. Note that closing an issue is equivalent to the state `Done`.
+- A user story may only be moved to the state `Ready` when: 
+  - A priority has been assigned.
+  - The scope is clearly defined and distinguished from other user stories in the states `Ready` or `in Progress`.
+  - The criteria for reaching the state `Done` are clear.
 - Every project member is eligible to propose user stories.
 ![Issue tracker screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_issuetracker.png)
 
