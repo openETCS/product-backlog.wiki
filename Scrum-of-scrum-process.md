@@ -23,15 +23,15 @@ This wiki page describes the implementation of the scrum of scrum process in the
 - User stories are implemented as [issues](https://github.com/openETCS/product-backlog/issues) in the product backlog repository
 - The title of a user story should
   - begin with "US-" (for User Story),
-  - describe the content of the user story in as few words as possible with single words concatenated by hyphen,
+  - describe the content of the user story in as few words as possible with single words concatenated by hyphens,
   - include the priority of the user story in form of ` Prio: X` concatenated to the title, where X is an integer in the interval [1...1000],
   - and not be changed, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
 - To visualize responsibilities a user story should be labeled with appropriate owner label `Owner WP1`,...,`Owner WP7` and  one or more stakeholder labels `Stakeholder WP1`,...,`Stakeholder WP7`. Moreover, the corresponding issue should be assigned to the WP leader (or the deputy) of the work package owning the user story.
 ![screenshot user story](https://github.com/openETCS/product-backlog/blob/master/figures/user_story.png)
 
 ## User stories in progress / handling of tasks on WP level
-- For user stories that currently in progress a break down into tasks should be done in the repository respectively issue tracker of the work package owning the user story.
-- An issue representing a task should be set up as follows
+- For user stories that are currently in progress a break down into tasks should be done in the repository respectively issue tracker of the work package owning the user story.
+- An issue representing a task should be set up as follows:
   - Labels representing the name of the corresponding user story of the product backlog should be created and assigned to the issue.
   - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
 
