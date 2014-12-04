@@ -22,7 +22,7 @@ This wiki page describes the implementation of the scrum of scrum process in the
 ## User stories
 - User stories are implemented as [issues](https://github.com/openETCS/product-backlog/issues) in the product backlog repository
 - The title of a user story should
-  - begin with "US-" (for User Story),
+  - begin with `US-` (for User Story),
   - describe the content of the user story in as few words as possible with single words concatenated by hyphens,
   - include the priority of the user story in form of ` Prio: X` concatenated to the title, where X is an integer in the interval [1...1000],
   - and not be changed, as the title may be used to refer to a user story from within a sprint backlog of a Work package. This however does not hold for the priority, which may be changed at any time.
