@@ -10,6 +10,7 @@ This wiki page describes the implementation of the scrum of scrum process in the
   - The scope is clearly defined and distinguished from other user stories in the states `Ready` or `in Progress`.
   - The criteria for reaching the state `Done` are clear.
 - Every project member is eligible to propose user stories.
+- New user stories shall remain in the state (respectively column) `Inbox` until they have been reviewed by the team in a grooming session.
 ![Issue tracker screenshot](https://github.com/openETCS/product-backlog/blob/master/figures/backlog_issuetracker.png)
 
 
