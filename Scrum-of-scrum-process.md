@@ -36,8 +36,8 @@ This wiki page describes the implementation of the scrum of scrum process in the
   - Labels representing the name of the corresponding user story of the product backlog should be created and assigned to the issue.
   - Within the issue, the corresponding user story of the product backlog should be referenced using hash tags for the sake of traceability and easy navigation.
 
-## Scrum of Scrum Meetings
-- We will have a session for backlog grooming every second week. The idea is to have this meeting alternating with the PMB meeting on Friday from 11:15 to 11:45 am.
-- Mandatory participants for this meeting are the work package leaders (or their participants). 
+## Scrum of scrum meetings
+- We will have a session for backlog grooming every week on Friday from 9h45 to 10h00 (we might use the WP6 telco slot from 10h00 to 10h15 if the WP6 telco is canceled).
+- Mandatory participants for this meeting are the work package leaders (or their deputies). 
 - The meeting will be announced via the projects google calendar.
 - For the initial backlog grooming there will be a dedicated meeting for each of the work packages.
